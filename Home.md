@@ -1,1 +1,1 @@
-Welcome to the react-native-modal-dropdown wiki!
+[Update History](https://github.com/sohobloo/react-native-modal-dropdown/wiki/Update-History)
