@@ -1,3 +1,10 @@
+### v0.5.0
+- React 16 compatibility.
+- Fix [#84](https://github.com/sohobloo/react-native-modal-dropdown/issues/84)
+
+### v0.4.4
+- Expose `keyboardShouldPersistTaps` prop on dropdown (ListView). 
+
 ### v0.4.3
 - Add ability to style dropdown text. See `dropdownTextStyle` and `dropdownTextHighlightStyle`. Thanks to @evansiroky
 - Fix `TouchableWithNativeFeedback` should be `TouchableNativeFeedback`
