@@ -1,3 +1,6 @@
+### v0.6.0
+- Introduce `renderButtonText` property to extract button text from object array data.
+
 ### v0.5.0
 - React 16 compatibility.
 - Fix [#84](https://github.com/sohobloo/react-native-modal-dropdown/issues/84)
