@@ -1,3 +1,7 @@
+### v0.6.1
+- Fix [#127](https://github.com/sohobloo/react-native-modal-dropdown/issues/127) `renderButtonText` does not work on `select(idx)`  (Thanks to [@swb2016](https://github.com/swb2016))
+- Code optimization.
+
 ### v0.6.0
 - Introduce `renderButtonText` property to extract button text from object array data.
 
